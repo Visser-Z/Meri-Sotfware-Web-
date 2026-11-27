@@ -114,7 +114,7 @@ h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.08; l
 .lead-form input.other[hidden] { display: none; }
 .phone-opt { margin-top: 18px; }
 .phone-opt[hidden] { display: none; }
-.phone-opt label span { color: var(--ink-400); }
+.phone-opt label span { color: var(--ink-500); }
 .lead-form fieldset { border: 0; margin: 20px 0 22px; min-width: 0; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
 .chips label { margin: 0; cursor: pointer; font: inherit; letter-spacing: 0; text-transform: none; }
