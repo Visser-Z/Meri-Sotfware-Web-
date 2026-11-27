@@ -41,13 +41,15 @@
     const phoneField = form.querySelector('.phone-field');
     const phoneBox = phoneField && phoneField.closest('.phone-opt');
 
+    // data-multi turns the chips into tick-as-many-as-you-like checkboxes, with the free text box always shown
+    const multi = 'multi' in form.dataset;
     const jobs = form.dataset.jobs ? form.dataset.jobs.split('|') : JOBS;
     jobs.forEach((job) => {
       const chip = document.createElement('label');
-      const radio = Object.assign(document.createElement('input'), { type: 'radio', name: `struggle-${index}`, value: job });
+      const radio = Object.assign(document.createElement('input'), { type: multi ? 'checkbox' : 'radio', name: `struggle-${index}`, value: job });
       const text = document.createElement('span');
       text.textContent = job;
-      radio.addEventListener('change', () => {
+      if (!multi) radio.addEventListener('change', () => {
         other.hidden = job !== 'Something else';
         if (!other.hidden) other.focus();
       });
@@ -83,13 +85,19 @@
       button.disabled = true;
       const picked = chips.querySelector('input:checked');
       const struggle = picked ? (!other.hidden && other.value.trim()) || picked.value : '';
+      const answers = multi
+        ? {
+          paperwork_captured_by_hand: [...chips.querySelectorAll('input:checked')].map((box) => box.value).join(', '),
+          details: other.value.trim(),
+        }
+        : { struggling_with: struggle };
       try {
         await post({
+          ...answers,
           from_name: form.dataset.from || 'Meri.Software website',
           // The call back number goes in the subject, so it shows in the inbox without opening the lead
           subject: `${form.dataset.subject || 'AI Opportunity Map request'}: ${contact}${callBack ? `, call ${callBack}` : ''}`,
           contact,
-          struggling_with: struggle,
           // Web3Forms uses "email" as the reply address, so only set it for a real one
           email: email ? contact : '',
           phone: callBack || (email ? '' : contact),

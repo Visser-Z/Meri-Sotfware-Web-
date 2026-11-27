@@ -17,20 +17,23 @@
 <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/pro.css">
 </head>
 <body>
 
-<header class="top">
+<header class="top" id="top">
   <div class="wrap top__inner">
-    <a class="logo" href="index.html"><img src="images/logo-mark.svg" alt="">Meri.Software</a>
-    <nav aria-label="Main">
-      <a href="virtual-assistant.html">AI Worker</a>
-      <a href="custom-software.html">AI Software</a>
-      <a href="#work">Our work</a>
+    <a class="logo" href="#top"><img src="images/logo-mark.svg" alt="" width="39" height="22">Meri.Software</a>
+    <button class="top__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+    <nav aria-label="Main" id="site-nav">
+      <a href="#how-it-works">How it works</a>
+      <a href="#industries">Industries</a>
+      <a href="#our-work">Our work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#about">About</a>
+      <a class="btn btn--teal top__cta" href="#contact" data-to-form>Get a free paperwork review</a>
     </nav>
-    <a class="btn btn--teal" href="#contact" data-to-form>Contact us</a>
   </div>
 </header>
 
@@ -40,68 +43,196 @@
   <canvas data-waves aria-hidden="true"></canvas>
   <div class="wrap hero__inner">
     <div class="hero__text">
-      <h1>AI integrated software for your business.</h1>
-      <p class="hero__sub">We specialise in putting AI to work inside businesses: software with AI built in, and the AI Worker that does your repetitive admin every morning.</p>
+      <p class="eyebrow">For businesses that move goods in Southern Africa</p>
+      <h1>Stop retyping paperwork.</h1>
+      <p class="hero__sub">We set up an Admin Worker inside your email and systems. It reads your dockets, weighbridge tickets, invoices and statements, captures them, matches what should match and flags what doesn't. Your team checks it and signs off.</p>
       <div class="hero__actions">
-        <a class="btn btn--light" href="virtual-assistant.html">Meet the AI Worker</a>
-        <a class="btn btn--line" href="#contact" data-to-form>Get in touch</a>
+        <a class="btn btn--light" href="#contact" data-to-form>Get a free paperwork review</a>
+        <a class="btn btn--line" href="#how-it-works">See how it works</a>
       </div>
-      <p class="hero__note">Built in Cape Town. 21 systems built for South African businesses.</p>
+      <p class="hero__note">Built in Cape Town · 21 systems live in South African businesses · Nothing goes out without your approval</p>
     </div>
     <aside class="memo" aria-label="Sample morning summary">
-      <div class="memo__head">07:00 · Your AI Worker <span>Sample</span></div>
+      <div class="memo__head">07:00 · Your morning, already done <span>Sample</span></div>
       <ul>
         <li>Invoices captured <b>38</b></li>
         <li>Payments matched <b>12</b></li>
         <li>Missing documents chased <b>2</b></li>
+        <li>2 loads not yet invoiced <b>R[X]</b><!-- TODO: fill --></li>
         <li class="ask">Follow ups waiting for your OK <b>3</b></li>
       </ul>
     </aside>
   </div>
 </section>
 
-<section class="sect sect--white" id="offers">
+<section class="sect sect--white" id="problem">
   <div class="wrap">
-    <p class="eyebrow">What we do</p>
-    <h2>Two ways we put AI to work in your business.</h2>
-    <div class="offers">
-      <article class="offer offer--ai">
-        <p class="eyebrow">AI Worker</p>
-        <h3>Your virtual admin assistant</h3>
-        <p>Set up for your business, working inside your email and systems, and asking before anything important goes out.</p>
-        <ul>
-          <li>Data capturing from invoices, dockets and statements</li>
-          <li>Payments matched to invoices</li>
-          <li>Follow ups for quotes and late payments</li>
-          <li>Inbox, reports and paperwork</li>
-        </ul>
-        <a class="btn btn--dark" href="virtual-assistant.html">Meet the AI Worker</a>
-      </article>
-      <article class="offer">
-        <p class="eyebrow">AI integrated software</p>
-        <h3>A system of your own, with AI built in</h3>
-        <p>When your business needs its own platform, we build it around the way you already work, and integrate AI where it saves real time.</p>
-        <ul>
-          <li>Bespoke platforms and portals</li>
-          <li>Business systems your team trusts</li>
-          <li>Integrations between the tools you use</li>
-          <li>AI that reads documents and drafts the work</li>
-        </ul>
-        <a class="btn btn--dark" href="custom-software.html">See AI integrated software</a>
-      </article>
+    <p class="eyebrow">The problem</p>
+    <h2>Somewhere in your office, someone is typing paper into a computer.</h2>
+    <p class="sect__lead">Dockets come back from the drivers. Suppliers send invoices as PDFs. The bank sends statements. The market sends reports. Then someone captures it all by hand, someone else checks it, and whatever doesn't match gets found weeks later, if it's found at all.</p>
+    <div class="cards cards--three">
+      <article class="card"><h3>Hours lost every day.</h3><p>Your best admin people spend their mornings capturing instead of running the business.</p></article>
+      <article class="card"><h3>Money slipping through.</h3><p>Loads that never get invoiced, short deliveries nobody queried, payments that never get chased.</p></article>
+      <article class="card"><h3>Numbers you can't trust yet.</h3><p>By the time the reports are ready, the decisions they should have informed have already been made.</p></article>
+    </div>
+    <p class="sect__close">It's not a people problem. It's a paperwork problem, and it's the kind software is now very good at.</p>
+  </div>
+</section>
+
+<section class="sect" id="how-it-works">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2>Up and running in weeks, not months.</h2>
+    <ol class="steps">
+      <li class="step"><h3>Show us the paperwork.</h3><p>Send us a week of the documents your team captures: dockets, tickets, invoices, statements, reports. We map where they come from and where they need to end up.</p></li>
+      <li class="step"><h3>We set up your Admin Worker.</h3><p>It connects to your inbox and your systems (Sage, Xero, Business Central, Excel, whatever you use) and learns your documents.</p></li>
+      <li class="step"><h3>You approve, it does the rest.</h3><p>Every morning it captures, matches and flags. Anything important waits for a yes from your team before it goes anywhere.</p></li>
+    </ol>
+    <div class="handles">
+      <h3>What the Admin Worker handles</h3>
+      <ul>
+        <li>Capturing invoices, dockets, weighbridge tickets and statements</li>
+        <li>Matching payments to invoices and deliveries to orders</li>
+        <li>Chasing missing documents and late payments</li>
+        <li>Morning reports that are ready before your team is</li>
+      </ul>
+      <p>No new system for your team to learn. It works inside the tools you already have.</p>
     </div>
   </div>
 </section>
 
-<section class="sect" id="work">
+<section class="sect sect--white" id="industries">
+  <div class="wrap">
+    <p class="eyebrow">Industries</p>
+    <h2>Built for businesses where goods move and paper follows.</h2>
+    <!-- Each card carries data-industry so it can link to its own industry page later. Add an href when those pages exist. -->
+    <div class="cards">
+      <article class="card" data-industry="fresh-produce"><h3>Fresh produce: market agents and packhouses.</h3><p>Consignments in, market reports out, and growers waiting to be paid. We read your daily market reports, match sales to consignments and get grower statements ready without the late nights.</p><p class="proof">Proof: Meri Fruits, live with a market agency.</p></article>
+      <article class="card" data-industry="haulage-logistics"><h3>Haulage and mining logistics.</h3><p>Every load has a docket, a weighbridge ticket and a fleet record, and they rarely agree. We reconcile tonnage across all three, flag the gaps and make sure every load gets invoiced.</p><p class="proof">Proof: tonnage reconciliation demo for mining haulage.</p></article>
+      <article class="card" data-industry="industrial-supply"><h3>Industrial supply and distribution.</h3><p>Delivery notes, supplier invoices and stock that never quite match the system. We capture the paperwork straight into your accounting or ERP and chase what's missing.</p><p class="proof">Proof: invoice capture for [industrial client once live].<!-- TODO: fill --></p></article>
+      <article class="card" data-industry="engineering-services"><h3>Engineering and site services.</h3><p>Job cards, safety files and compliance packs that eat a day per job. We put them together from the job details you already have, ready for a person to sign off.</p><p class="proof">Proof: safety file builder, live in petroleum engineering.</p></article>
+    </div>
+    <p class="sect__close">Not on the list? If your team captures paperwork by hand, we can probably help. <a href="#contact" data-to-form>Tell us the job</a>.</p>
+  </div>
+</section>
+
+<section class="sect" id="our-work">
   <div class="wrap">
     <p class="eyebrow">Our work</p>
-    <h2>A few of the 21 systems we've built.</h2>
-    <p class="sect__lead">Client names stay private. The tag says where each one stands today.</p>
-    <div class="cats">
-      <article class="cat"><h3>Reports that pull themselves</h3><p>Market reports arrive read and matched every morning, instead of retyped into Excel. <a href="meri-fruits.html">Case study</a></p><span class="tag tag--live">Live · Fresh produce</span></article>
-      <article class="cat"><h3>Safety files built, not typed</h3><p>Each file is compiled from the job details, and a person signs it off.</p><span class="tag tag--live">Live · Petroleum engineering</span></article>
-      <article class="cat"><h3>Tonnage that reconciles itself</h3><p>Load dockets reconciled and the fleet in one view, without spreadsheets.</p><span class="tag">Working demo · Mining haulage</span></article>
+    <h2>What it looks like in real businesses.</h2>
+    <p class="sect__lead">Client names stay private. Here's what changed.</p>
+    <div class="cases">
+      <article class="case">
+        <span class="tag tag--live">Live</span>
+        <dl>
+          <dt>Business</dt><dd>Fresh produce market agency, [province], [X] staff.<!-- TODO: fill --></dd>
+          <dt>Before</dt><dd>Morning market reports matched by hand, [X] hours a day.<!-- TODO: fill --></dd>
+          <dt>What we built</dt><dd>Reports pulled and matched automatically before the team arrives.</dd>
+          <dt>After</dt><dd>Done by 07:00, [X] hours a week saved.<!-- TODO: fill --></dd>
+        </dl>
+        <a class="case__link" href="meri-fruits.html">Read the case study</a>
+      </article>
+      <article class="case">
+        <span class="tag tag--live">Live</span>
+        <dl>
+          <dt>Business</dt><dd>Petroleum engineering contractor, [province].<!-- TODO: fill --></dd>
+          <dt>Before</dt><dd>Safety files compiled manually, [X] hours per job.<!-- TODO: fill --></dd>
+          <dt>What we built</dt><dd>Files built from job details, signed off by a person.</dd>
+          <dt>After</dt><dd>[X] minutes per file, consistent every time.<!-- TODO: fill --></dd>
+        </dl>
+      </article>
+      <article class="case">
+        <span class="tag">Working demo</span>
+        <dl>
+          <dt>Business</dt><dd>Mining haulage operator.</dd>
+          <dt>Before</dt><dd>Dockets, weighbridge tickets and fleet data checked separately.</dd>
+          <dt>What we built</dt><dd>One view reconciling all three, with gaps flagged.</dd>
+          <dt>After</dt><dd>Every load accounted for. Ask us for a demo.</dd>
+        </dl>
+      </article>
+    </div>
+    <!-- Testimonial: stays hidden until the quote is real. Fill in the placeholders, then delete the hidden attribute. -->
+    <figure class="quote" hidden>
+      <blockquote><p>"[One sentence from the fresh produce client about the time saved or what it changed.]"<!-- TODO: fill --></p></blockquote>
+      <figcaption>[First name], [Role], fresh produce agency, [province]<!-- TODO: fill --></figcaption>
+    </figure>
+    <a class="btn btn--dark sect__btn" href="#contact" data-to-form>See it working on a call</a>
+  </div>
+</section>
+
+<section class="sect sect--quiet" id="custom">
+  <div class="wrap custom">
+    <div>
+      <p class="eyebrow">Custom builds</p>
+      <h2>Process doesn't fit a box? We build around it.</h2>
+    </div>
+    <div>
+      <p>Some operations need their own system: a job tracker for a workshop, a back office for a market agency, a portal for your customers. When the Admin Worker isn't enough, we design and build software around the way you already work, with AI built in where it saves time.</p>
+      <ul>
+        <li>Workshop job tracking from quote to invoice</li>
+        <li>Back-office platforms for fresh produce agencies</li>
+        <li>Integrations between the tools you already pay for</li>
+      </ul>
+      <a class="btn btn--ghost" href="#contact" data-to-form>Talk to us about a custom build</a>
+    </div>
+  </div>
+</section>
+
+<section class="sect sect--white" id="about">
+  <div class="wrap about">
+    <!-- TODO: fill. Add images/visser.jpg (a real photo, not stock), then swap this placeholder for:
+         <img src="images/visser.jpg" alt="Visser, founder of Meri.Software" width="480" height="560"> -->
+    <div class="about__photo" role="img" aria-label="Photo of Visser to come"><img src="images/logo-mark.svg" alt="" width="78" height="44"></div>
+    <div>
+      <p class="eyebrow">About</p>
+      <h2>Hi, I'm Visser.</h2>
+      <p>I started Meri.Software in Cape Town because I kept seeing the same thing in good businesses: capable people stuck capturing paperwork instead of running the operation. I build every system myself, I answer my own phone, and I stay on after go-live to make sure it keeps working.</p>
+      <p>21 systems later, the pattern hasn't changed. The paperwork is different in every industry, but the fix is the same: let software do the capturing and checking, and let your people do the decisions.</p>
+      <ul class="about__contact">
+        <li><span>WhatsApp</span><a href="https://wa.me/27817013089" target="_blank" rel="noopener">081 701 3089</a></li>
+        <li><span>Phone</span><a href="tel:+27817013089">081 701 3089</a></li>
+        <li><span>Email</span><a href="mailto:visser@meri-ai.com">visser@meri-ai.com</a></li>
+      </ul>
+      <p class="about__co">Meri Software (Pty) Ltd · Cape Town · Reg. 2026/640209/07</p>
+    </div>
+  </div>
+</section>
+
+<section class="sect" id="pricing">
+  <div class="wrap">
+    <p class="eyebrow">Free paperwork review</p>
+    <h2>Get a free paperwork review.</h2>
+    <p class="sect__lead">Send us a sample of the documents your team captures each week. Within 5 working days we'll send back a one-page map showing what could be automated, how many hours it would save and what it would cost. No obligation, no sales pressure.</p>
+    <a class="btn btn--dark sect__btn" href="#contact" data-to-form>Get a free paperwork review</a>
+
+    <h3 class="sub">Simple monthly pricing.</h3>
+    <!-- Prices come from js/pricing.js, so they can be changed in one place. -->
+    <div class="prices">
+      <article class="price price--main">
+        <span class="tag">Recommended</span>
+        <h4>Admin Worker</h4>
+        <p>Set-up for your documents and systems, daily capture, matching and follow-ups, support.</p>
+        <p class="price__amount">Set-up from <span data-price="workerSetup"></span>, then from <span data-price="workerMonthly"></span>/month.</p>
+      </article>
+      <article class="price">
+        <h4>Custom build</h4>
+        <p>A system designed around your operation, with hosting and support.</p>
+        <p class="price__amount">Quoted per project, usually from <span data-price="customFrom"></span>.</p>
+      </article>
+    </div>
+    <p class="sect__close">Most clients start with one document type, see it working, then add more.</p>
+  </div>
+</section>
+
+<section class="sect sect--white" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">Questions</p>
+    <h2>Good to know.</h2>
+    <div class="faq">
+      <details><summary>Do we have to change our systems?</summary><p>No. The Admin Worker works inside your existing email, accounting and ERP.</p></details>
+      <details><summary>What if it gets something wrong?</summary><p>Anything that matters waits for a person to approve it. It flags what it isn't sure about instead of guessing.</p></details>
+      <details><summary>Is our data safe?</summary><p>Your data stays in your systems and is handled in line with POPIA. Read our <a href="privacy.html">Privacy Notice</a>.</p></details>
+      <details><summary>How long until it's working?</summary><p>Usually [X] weeks from first conversation to the first morning run.<!-- TODO: fill --></p></details>
     </div>
   </div>
 </section>
@@ -109,17 +240,16 @@
 <section class="ask" id="contact">
   <div class="wrap ask__grid">
     <div>
-      <p class="eyebrow">Get in touch</p>
-      <h2>Tell us the job.</h2>
-      <p class="ask__lead">We'll tell you whether the AI Worker or a custom build fits, how it would work, and what it costs. We reply within 24 hours.</p>
-      <p class="call">Rather talk now? Call <a href="tel:+27817013089">081 701 3089</a> or <a href="https://wa.me/27817013089?text=Hi%20Meri.Software%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20my%20business." target="_blank" rel="noopener">WhatsApp us</a>.</p>
+      <p class="eyebrow">Contact</p>
+      <h2>Tell us what your team captures by hand.</h2>
+      <p class="ask__lead">We'll reply within 24 hours. Prefer WhatsApp? <a href="https://wa.me/27817013089?text=Hi%20Meri.Software%2C%20I%20saw%20your%20website%20and%20I%27d%20like%20to%20talk%20about%20my%20paperwork." target="_blank" rel="noopener">081 701 3089</a></p>
     </div>
     <div class="panel">
-      <form class="lead-form" novalidate data-from="Meri.Software home page" data-subject="Website enquiry" data-page="home" data-thanks="We'll reply within 24 hours." data-jobs="The AI Worker|A system of our own|Connecting our systems|Not sure yet|Something else">
+      <form class="lead-form" novalidate data-multi data-from="Meri.Software home page" data-subject="Paperwork review request" data-page="home" data-thanks="We'll reply within 24 hours." data-jobs="Dockets|Invoices|Statements|Market reports|Other">
         <label for="contact-end">Where do we reach you?</label>
         <input class="contact contact-field" id="contact-end" type="text" autocomplete="email" placeholder="Email or WhatsApp number" aria-describedby="fine-end">
         <div class="phone-opt"><label for="phone-end">Phone number, for a quick call back <span>(optional)</span></label><input class="contact phone-field" id="phone-end" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 082 123 4567"></div>
-        <fieldset><legend>What are you looking for?</legend><div class="chips"></div><input class="other" type="text" placeholder="In a few words" aria-label="What are you looking for?" hidden></fieldset>
+        <fieldset><legend>What paperwork does your team capture by hand?</legend><div class="chips"></div><input class="other" type="text" placeholder="In a few words (optional)" aria-label="Tell us more about the paperwork"></fieldset>
         <button class="btn btn--dark" type="submit">Send</button>
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="error" role="alert" hidden></p>
@@ -134,13 +264,14 @@
 <footer>
   <div class="wrap">
     <span>© <span id="year">2026</span> Meri Software (Pty) Ltd · Reg. 2026/640209/07</span>
-    <span><a href="virtual-assistant.html">AI Worker</a> · <a href="custom-software.html">AI Software</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · visser@meri-ai.com</span>
+    <span><a href="virtual-assistant.html">Admin Worker</a> · <a href="custom-software.html">Custom builds</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:visser@meri-ai.com">visser@meri-ai.com</a></span>
   </div>
 </footer>
 
 <script src="js/lead-form.js"></script>
 <script src="js/frame.js"></script>
+<script src="js/pricing.js"></script>
 <script src="js/waves.js"></script>
-<script src="js/whatsapp.js" data-text="Hi Meri.Software, I saw your website and I'd like to talk about my business."></script>
+<script src="js/whatsapp.js" data-text="Hi Meri.Software, I saw your website and I'd like to talk about my paperwork."></script>
 </body>
 </html>

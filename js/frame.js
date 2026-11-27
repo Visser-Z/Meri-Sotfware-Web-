@@ -17,6 +17,22 @@
     document.querySelectorAll('.hero__main, .close').forEach((part) => watcher.observe(part));
   }
 
+  // Mobile menu: the toggle opens the main nav as a panel under the top bar
+  const toggle = document.querySelector('.top__toggle');
+  const top = toggle && toggle.closest('.top');
+  if (toggle && top) {
+    const setOpen = (open) => {
+      top.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    toggle.addEventListener('click', () => setOpen(!top.classList.contains('is-open')));
+    top.querySelectorAll('nav a').forEach((link) => link.addEventListener('click', () => setOpen(false)));
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && top.classList.contains('is-open')) { setOpen(false); toggle.focus(); }
+    });
+  }
+
   const year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 })();
