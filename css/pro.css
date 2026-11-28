@@ -271,9 +271,6 @@ ol.steps { list-style: none; }
 .case dt { margin-top: 16px; font: 600 12px/1 var(--display); letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-700); }
 .case dd { margin-top: 6px; font-size: 16px; line-height: 1.45; color: var(--ink-700); }
 .case__link { margin-top: auto; padding-top: 20px; font-weight: 600; font-size: 16px; color: var(--accent-700); }
-.quote { margin-top: 36px; padding: 26px 30px; border-left: 3px solid var(--accent-500); background: #fff; }
-.quote blockquote { font: 500 24px/1.3 var(--display); }
-.quote figcaption { margin-top: 10px; font-size: 15px; color: var(--ink-500); }
 
 /* Custom builds: deliberately quieter than the Admin Worker sections */
 .sect--quiet { padding: 64px 0; border-top: 1px solid var(--ink-200); }
@@ -286,9 +283,7 @@ ol.steps { list-style: none; }
 .btn--ghost { border-color: var(--ink-900); color: var(--ink-900); background: transparent; }
 .btn--ghost:hover { background: var(--ink-900); color: #fff; }
 
-.about { display: grid; grid-template-columns: minmax(0, 360px) minmax(0, 1fr); gap: 56px; align-items: center; }
-.about__photo { display: grid; place-items: center; aspect-ratio: 6 / 7; background: var(--ink-100); border: 1px solid var(--ink-200); }
-.about__photo img { opacity: 0.35; }
+.about > div { max-width: 860px; }
 .about h2 + p { margin-top: 18px; }
 .about p { margin-top: 14px; max-width: 40em; color: var(--ink-700); }
 .about__contact { margin-top: 24px; border-top: 1px solid var(--ink-200); }
@@ -317,8 +312,7 @@ ol.steps { list-style: none; }
   .cards--three { grid-template-columns: minmax(0, 1fr); }
   .cards--three .card + .card { border-left: 0; border-top: 1px solid var(--ink-200); }
   .cases { grid-template-columns: minmax(0, 1fr); }
-  .custom, .about { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .about__photo { width: min(280px, 100%); }
+  .custom { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 }
 @media (max-width: 760px) {
   .prices { grid-template-columns: minmax(0, 1fr); }
