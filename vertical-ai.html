@@ -21,75 +21,72 @@
 <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/pro.css">
-<link rel="stylesheet" href="css/layer.css">
+<!-- Fonts load without holding up the first paint; the system fallbacks in site.css show until they arrive -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap top__inner">
+<div class="announce">
+  <p>Free AI map: a one-page plan of your departments, back within 5 working days. <a href="#check" data-to-form>Request yours</a></p>
+</div>
+
+<header class="top" id="top">
+  <div class="top__bar">
     <a class="logo" href="index.html"><img src="images/logo-mark.svg" alt="" width="39" height="22">Meri.Software</a>
-    <button class="top__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
     <nav aria-label="Main" id="site-nav">
-      <a href="#layer">The model</a>
-      <a href="#how">How it works</a>
-      <a href="#pricing">Pricing</a>
-      <a href="#questions">Questions</a>
+      <a href="vertical-ai.html" aria-current="page">Vertical AI</a>
       <a href="custom-software.html">Custom builds</a>
-      <a class="btn btn--teal top__cta" href="#check" data-to-form>Get a free AI map</a>
+      <a href="index.html#our-work">Our work</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#about">About</a>
+      <a class="btn btn--light top__cta" href="#check" data-to-form>Get a free AI map</a>
     </nav>
+    <button class="top__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
   </div>
 </header>
 
 <main>
 
-<section class="hero">
-  <canvas data-waves aria-hidden="true"></canvas>
+<section class="hero hero--page" aria-labelledby="hero-title">
+  <svg class="hero__lines" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#3f9f97" stroke-width="1">
+      <path d="M-40 610 C 260 560, 520 700, 820 600 S 1260 440, 1500 520" opacity=".55"/>
+      <path d="M-40 630 C 260 580, 520 720, 820 622 S 1260 464, 1500 546" opacity=".45"/>
+      <path d="M-40 650 C 260 600, 520 740, 820 644 S 1260 488, 1500 572" opacity=".38"/>
+      <path d="M-40 670 C 260 620, 520 760, 820 666 S 1260 512, 1500 598" opacity=".3"/>
+      <path d="M-40 690 C 260 640, 520 780, 820 688 S 1260 536, 1500 624" opacity=".24"/>
+      <path d="M-40 710 C 260 660, 520 800, 820 710 S 1260 560, 1500 650" opacity=".18"/>
+      <path d="M-40 730 C 260 680, 520 820, 820 732 S 1260 584, 1500 676" opacity=".13"/>
+    </g>
+  </svg>
   <div class="wrap hero__inner">
-    <div class="hero__text">
-      <p class="eyebrow">Vertical AI for businesses that run on operations</p>
-      <h1>An AI trained on your business, not on the internet.</h1>
-      <p class="hero__sub">We train an AI on how your business actually runs, link it to the systems you already use, and place it between your operation and your planning. You add it one department at a time.</p>
-      <div class="hero__actions">
-        <a class="btn btn--light" href="#check" data-to-form>Get a free AI map</a>
-        <a class="btn btn--line" href="#layer">See the model</a>
-      </div>
-      <p class="hero__note">By Meri.Software, built in Cape Town · 21 systems live in South African businesses</p>
+    <p class="mono hero__kicker">Vertical AI for businesses that run on operations</p>
+    <h1 id="hero-title">An AI trained on your business, not on the internet.</h1>
+    <p class="hero__sub">We train an AI on how your business actually runs, link it to the systems you already use, and place it between your operation and your planning. You add it one department at a time.</p>
+    <div class="hero__actions">
+      <a class="btn btn--light" href="#check" data-to-form>Get a free AI map</a>
+      <a class="btn btn--line" href="#layer">See the model</a>
     </div>
-    <aside class="memo" aria-label="Sample morning report from the AI layer">
-      <div class="memo__head">07:00 · Your AI layer <span>Sample</span></div>
-      <ul>
-        <li>Operations · loads not yet invoiced <b>2</b></li>
-        <li>Finance · payments matched <b>12</b></li>
-        <li>Sales · quotes followed up <b>4</b></li>
-        <li>Procurement · invoices over agreed rate <b>1</b></li>
-        <li class="ask">Decisions waiting for you <b>3</b></li>
-      </ul>
-    </aside>
   </div>
-</section>
-
-<section class="sect sect--white" id="layer">
-  <div class="wrap">
-    <p class="eyebrow">The model</p>
-    <h2>One AI layer between the floor and the office.</h2>
-    <p class="sect__lead">Your systems feed it from below. Your planning side gets clear answers from above. Each department it runs is trained on that department's own work. Pick a department to see what it does, and link it to build your layer.</p>
-    <div data-layer-model>
-      <!-- Shown only when the script can't run -->
-      <p class="vx-note">Departments: Operations, Logistics, Finance, Sales, Procurement and Compliance. Each one reads from your systems, does the work, reports to your planning side and waits for your OK on what matters.</p>
-    </div>
-    <p class="vx-note">Sample model. Your layer is mapped around your own departments and systems.</p>
-  </div>
+  <ul class="wrap hero__facts mono">
+    <li>By Meri.Software, built in Cape Town</li>
+    <li>21 systems live in South African businesses</li>
+  </ul>
 </section>
 
 <section class="sect" id="vertical">
   <div class="wrap">
-    <p class="eyebrow">Why vertical</p>
-    <h2>General AI knows everything except your business.</h2>
-    <p class="sect__lead">A chat tool can write a nice email. It doesn't know your rates, your customers, your loads or your rules, and it can't see your systems. A vertical AI does, because it's built for your industry and trained on your operation.</p>
-    <div class="fit">
-      <div>
+    <div class="sect-head">
+      <p class="mono label">Why vertical</p>
+      <h2>General AI knows everything except your business.</h2>
+      <p>A chat tool can write a nice email. It doesn't know your rates, your customers, your loads or your rules, and it can't see your systems. A vertical AI does, because it's built for your industry and trained on your operation.</p>
+    </div>
+    <div class="compare">
+      <div class="compare__light">
+        <p class="mono label">General</p>
         <h3>A general AI tool</h3>
         <ul>
           <li>Knows the internet, not your business</li>
@@ -98,7 +95,8 @@
           <li>Starts from zero in every chat</li>
         </ul>
       </div>
-      <div>
+      <div class="compare__dark">
+        <p class="mono label">Vertical</p>
         <h3>Your vertical AI</h3>
         <ul>
           <li>Trained on your prices, rules, customers and history</li>
@@ -111,44 +109,141 @@
   </div>
 </section>
 
-<section class="sect sect--white" id="how">
+<section class="model" id="layer">
   <div class="wrap">
-    <p class="eyebrow">How it works</p>
-    <h2>Trained, linked and running in weeks.</h2>
-    <ol class="steps">
-      <li class="step"><h3>Map your departments.</h3><p>We walk through how work moves from your floor to your office, and pick the department where AI pays for itself first. That's your free AI map.</p></li>
-      <li class="step"><h3>Train and link.</h3><p>We train it on that department's documents, price lists and rules, and link it to your email, accounting, ERP and files. Your team learns nothing new.</p></li>
-      <li class="step"><h3>Run it, then add the next.</h3><p>It runs the department every day and reports up to your planning side. When it's paying its way, we link the next department.</p></li>
+    <div class="sect-head">
+      <p class="mono label">The model</p>
+      <h2>One AI layer between the floor and the office.</h2>
+      <p>Your systems feed it from below. Your planning side gets clear answers from above. Each department it runs is trained on that department's own work. Open a department to see what it does.</p>
+    </div>
+
+    <ol class="depts">
+      <li><details class="dept">
+        <summary><span class="dept__name">Operations</span><span class="dept__line">Knows every job from order to done, and spots what is slipping before your customer does.</span><span class="dept__num mono">/01</span></summary>
+        <dl class="dept__facts">
+          <div><dt class="mono">Reads from your systems</dt><dd>Job cards, orders, delivery notes and stock levels.</dd></div>
+          <div><dt class="mono">What it does</dt><dd>Tracks every job, matches deliveries to orders and flags what is late or short.</dd></div>
+          <div><dt class="mono">What planning gets</dt><dd>What is on, what is late and what is at risk this week.</dd></div>
+          <div><dt class="mono">Waits for your OK</dt><dd>Changes to the schedule and anything sent to a customer.</dd></div>
+        </dl>
+      </details></li>
+      <li><details class="dept">
+        <summary><span class="dept__name">Logistics</span><span class="dept__line">Reconciles every load across the docket, the weighbridge ticket and the fleet record.</span><span class="dept__num mono">/02</span></summary>
+        <dl class="dept__facts">
+          <div><dt class="mono">Reads from your systems</dt><dd>Trip sheets, weighbridge tickets and tracker data.</dd></div>
+          <div><dt class="mono">What it does</dt><dd>Matches tonnage across all three, flags the gaps and makes sure every load gets invoiced.</dd></div>
+          <div><dt class="mono">What planning gets</dt><dd>Cost per load, truck use and loads not yet billed.</dd></div>
+          <div><dt class="mono">Waits for your OK</dt><dd>Credit notes and anything that changes a customer invoice.</dd></div>
+        </dl>
+      </details></li>
+      <li><details class="dept">
+        <summary><span class="dept__name">Finance</span><span class="dept__line">Captures, matches and chases, so the books are right before your day starts.</span><span class="dept__num mono">/03</span></summary>
+        <dl class="dept__facts">
+          <div><dt class="mono">Reads from your systems</dt><dd>Invoices, bank statements and your accounting system.</dd></div>
+          <div><dt class="mono">What it does</dt><dd>Captures invoices, matches every payment and chases what is late, in your name.</dd></div>
+          <div><dt class="mono">What planning gets</dt><dd>Cash position, who owes what, and margin per customer.</dd></div>
+          <div><dt class="mono">Waits for your OK</dt><dd>Reminders to customers and anything posted to the books.</dd></div>
+        </dl>
+      </details></li>
+      <li><details class="dept">
+        <summary><span class="dept__name">Sales</span><span class="dept__line">Turns enquiries into quotes with your own prices and rules, then follows up.</span><span class="dept__num mono">/04</span></summary>
+        <dl class="dept__facts">
+          <div><dt class="mono">Reads from your systems</dt><dd>Enquiries on email and WhatsApp, your price lists and past quotes.</dd></div>
+          <div><dt class="mono">What it does</dt><dd>Drafts quotes, logs every enquiry and follows up after 2, 7 and 14 days.</dd></div>
+          <div><dt class="mono">What planning gets</dt><dd>Pipeline, win rate and the work to expect next month.</dd></div>
+          <div><dt class="mono">Waits for your OK</dt><dd>Every quote before it goes to a customer.</dd></div>
+        </dl>
+      </details></li>
+      <li><details class="dept">
+        <summary><span class="dept__name">Procurement</span><span class="dept__line">Checks what you are charged against what arrived and what you agreed.</span><span class="dept__num mono">/05</span></summary>
+        <dl class="dept__facts">
+          <div><dt class="mono">Reads from your systems</dt><dd>Supplier invoices, stock levels and price lists.</dd></div>
+          <div><dt class="mono">What it does</dt><dd>Matches supplier invoices to deliveries and agreed rates, and flags what to reorder.</dd></div>
+          <div><dt class="mono">What planning gets</dt><dd>Stock cover, supplier price creep and what to order next.</dd></div>
+          <div><dt class="mono">Waits for your OK</dt><dd>Purchase orders and disputes with suppliers.</dd></div>
+        </dl>
+      </details></li>
+      <li><details class="dept">
+        <summary><span class="dept__name">Compliance</span><span class="dept__line">Builds the files and packs that eat a day per job, and watches every expiry date.</span><span class="dept__num mono">/06</span></summary>
+        <dl class="dept__facts">
+          <div><dt class="mono">Reads from your systems</dt><dd>Job details, certificates, licences and inspection records.</dd></div>
+          <div><dt class="mono">What it does</dt><dd>Builds safety files and compliance packs from the job details, and tracks expiry dates.</dd></div>
+          <div><dt class="mono">What planning gets</dt><dd>What expires this month and how ready you are for an audit.</dd></div>
+          <div><dt class="mono">Waits for your OK</dt><dd>Every file is signed off by a person.</dd></div>
+        </dl>
+      </details></li>
     </ol>
+
+    <div class="systems">
+      <p class="mono label">It links to the systems you already use</p>
+      <ul>
+        <li><b>Email &amp; WhatsApp</b><span>Orders, queries, PDFs</span></li>
+        <li><b>Accounting</b><span>Sage, Xero, Pastel</span></li>
+        <li><b>ERP &amp; stock</b><span>Business Central, Odoo</span></li>
+        <li><b>Excel &amp; files</b><span>Sheets, scans, job cards</span></li>
+        <li><b>Fleet &amp; weighbridge</b><span>Trackers and tickets</span></li>
+        <li><b>Bank &amp; portals</b><span>Statements, market reports</span></li>
+      </ul>
+    </div>
+    <p class="note">Sample model. Your layer is mapped around your own departments and systems.</p>
   </div>
 </section>
 
-<section class="sect" id="pricing">
+<section class="split" id="how">
+  <div class="wrap split__grid">
+    <div class="split__dark">
+      <div class="memo" role="img" aria-label="Sample morning report from the AI layer">
+        <p class="memo__head mono">07:00 · Your AI layer <span>Sample</span></p>
+        <ul>
+          <li>Operations · loads not yet invoiced <b>2</b></li>
+          <li>Finance · payments matched <b>12</b></li>
+          <li>Sales · quotes followed up <b>4</b></li>
+          <li>Procurement · invoices over agreed rate <b>1</b></li>
+          <li class="memo__ask">Decisions waiting for you <b>3</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="split__card">
+      <p class="mono label">How it works</p>
+      <h2>Trained, linked and running in weeks.</h2>
+      <ol class="steps">
+        <li><span class="mono">01</span><div><h3>Map your departments.</h3><p>We walk through how work moves from your floor to your office, and pick the department where AI pays for itself first. That's your free AI map.</p></div></li>
+        <li><span class="mono">02</span><div><h3>Train and link.</h3><p>We train it on that department's documents, price lists and rules, and link it to your email, accounting, ERP and files. Your team learns nothing new.</p></div></li>
+        <li><span class="mono">03</span><div><h3>Run it, then add the next.</h3><p>It runs the department every day and reports up to your planning side. When it's paying its way, we link the next department.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="pricing" id="pricing">
   <div class="wrap">
-    <p class="eyebrow">Pricing</p>
-    <h2>Priced per department.</h2>
-    <p class="sect__lead">You pay for the departments you link, and nothing else. Start with one, see it working, then grow the layer.</p>
+    <div class="sect-head">
+      <p class="mono label">Pricing</p>
+      <h2>Priced per department.</h2>
+      <p>You pay for the departments you link, and nothing else. Start with one, see it working, then grow the layer.</p>
+    </div>
     <div class="prices">
       <article class="price price--main">
-        <span class="tag">Start here</span>
-        <h4>Per department</h4>
+        <p class="mono">Start here</p>
+        <h3>Per department</h3>
         <p>Training on that department's work, links to its systems, daily running, reporting to your planning side, and support.</p>
         <p class="price__amount">A set-up fee per department, then a monthly fee per department. Your free AI map shows both.</p>
       </article>
       <article class="price">
-        <h4>Whole-business layer</h4>
+        <p class="mono">Everything</p>
+        <h3>Whole-business layer</h3>
         <p>Every department linked, with one planning view and morning brief for the owner and management.</p>
         <p class="price__amount">Quoted on your AI map.</p>
       </article>
     </div>
-    <p class="sect__close">The price is in writing, next to what it saves you, before any work starts.</p>
+    <p class="note">The price is in writing, next to what it saves you, before any work starts.</p>
   </div>
 </section>
 
 <section class="ask" id="check">
   <div class="wrap ask__grid">
     <div>
-      <p class="eyebrow">Free AI map</p>
+      <p class="mono label">Free AI map</p>
       <h2>Show us how your business runs.</h2>
       <p class="ask__lead">Within 24 hours we'll tell you which department to link first, what it would take off your team, and what it costs.</p>
       <ul class="ask__list">
@@ -164,7 +259,7 @@
         <input class="contact contact-field" id="contact-top" type="text" autocomplete="email" placeholder="Email or WhatsApp number" aria-describedby="fine-top">
         <div class="phone-opt"><label for="phone-top">Phone number, for a quick call back <span>(optional)</span></label><input class="contact phone-field" id="phone-top" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 082 123 4567"></div>
         <fieldset><legend>Which departments should we look at?</legend><div class="chips"></div><input class="other" type="text" placeholder="Your industry, in a few words (optional)" aria-label="Your industry"></fieldset>
-        <button class="btn btn--dark" type="submit">Get my free AI map</button>
+        <button class="btn btn--teal" type="submit">Get my free AI map</button>
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="error" role="alert" hidden></p>
         <p class="fine" id="fine-top">By sending, you agree we may contact you about your AI map. <a href="privacy.html" target="_blank">Privacy Notice</a>.</p>
@@ -173,10 +268,12 @@
   </div>
 </section>
 
-<section class="sect" id="questions">
-  <div class="wrap">
-    <p class="eyebrow">Questions</p>
-    <h2>Good to know.</h2>
+<section class="about" id="questions">
+  <div class="wrap about__grid">
+    <div>
+      <p class="mono label">Questions</p>
+      <h2>Good to know.</h2>
+    </div>
     <div class="faq">
       <details><summary>What is vertical AI?</summary><p>AI built for one industry and trained on one business: your documents, prices, rules and history. Instead of a general tool you type into, it sits inside your operation and does the department's work every day.</p></details>
       <details><summary>Is it a chatbot?</summary><p>No. It works in the background, inside your systems. You can ask it questions about your business, but its main job is the daily work, and reporting what matters to your planning side.</p></details>
@@ -190,17 +287,65 @@
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© <span id="year">2026</span> Meri Software (Pty) Ltd · Reg. 2026/640209/07</span>
-    <span><a href="index.html">Home</a> · <a href="custom-software.html">Custom builds</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · <a href="mailto:visser@meri-ai.com">visser@meri-ai.com</a></span>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <a class="logo logo--dark" href="index.html"><img src="images/logo-mark.svg" alt="" width="39" height="22">Meri.Software</a>
+      <p>Vertical AI trained on your business, linked per department. Built in Cape Town.</p>
+      <div class="foot__pills">
+        <a class="pill" href="https://wa.me/27817013089" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="pill" href="mailto:visser@meri-ai.com">Email</a>
+        <a class="pill" href="tel:+27817013089">Call</a>
+      </div>
+    </div>
+    <div>
+      <p class="mono foot__h">Departments</p>
+      <ul>
+        <li><a href="vertical-ai.html#layer">Operations</a></li>
+        <li><a href="vertical-ai.html#layer">Logistics</a></li>
+        <li><a href="vertical-ai.html#layer">Finance</a></li>
+        <li><a href="vertical-ai.html#layer">Sales</a></li>
+        <li><a href="vertical-ai.html#layer">Procurement</a></li>
+        <li><a href="vertical-ai.html#layer">Compliance</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Industries</p>
+      <ul>
+        <li><a href="index.html#industries">Fresh produce</a></li>
+        <li><a href="index.html#industries">Haulage and mining logistics</a></li>
+        <li><a href="index.html#industries">Industrial supply</a></li>
+        <li><a href="index.html#industries">Engineering and site services</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Company</p>
+      <ul>
+        <li><a href="vertical-ai.html">Vertical AI</a></li>
+        <li><a href="custom-software.html">Custom builds</a></li>
+        <li><a href="meri-fruits.html">Meri Fruits case study</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Free AI map</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Legal</p>
+      <ul>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="privacy.html">Privacy Notice</a></li>
+        <li><a href="mailto:visser@meri-ai.com">visser@meri-ai.com</a></li>
+        <li><a href="tel:+27817013089">081 701 3089</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot__bottom mono">
+    <span>© <span id="year">2026</span> Meri Software (Pty) Ltd · Cape Town · Reg. 2026/640209/07</span>
   </div>
 </footer>
 
 <script src="js/lead-form.js"></script>
 <script src="js/frame.js"></script>
-<script src="js/waves.js"></script>
-<script src="js/layer-model.js"></script>
 <script src="js/whatsapp.js" data-text="Hi Meri.Software, I'd like to know more about vertical AI for my business."></script>
 </body>
 </html>

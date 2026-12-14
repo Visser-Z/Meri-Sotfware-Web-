@@ -17,38 +17,64 @@
 <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/pro.css">
+<!-- Fonts load without holding up the first paint; the system fallbacks in site.css show until they arrive -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
 
-<header class="top">
-  <div class="wrap top__inner">
-    <a class="logo" href="index.html"><img src="images/logo-mark.svg" alt="">Meri.Software</a>
-    <nav aria-label="Main">
+<div class="announce">
+  <p>Free AI map: a one-page plan of your departments, back within 5 working days. <a href="#demo" data-to-form>Request yours</a></p>
+</div>
+
+<header class="top" id="top">
+  <div class="top__bar">
+    <a class="logo" href="index.html"><img src="images/logo-mark.svg" alt="" width="39" height="22">Meri.Software</a>
+    <nav aria-label="Main" id="site-nav">
       <a href="vertical-ai.html">Vertical AI</a>
-      <a href="custom-software.html">AI Software</a>
-      <a href="#modules">The modules</a>
+      <a href="custom-software.html">Custom builds</a>
+      <a href="index.html#our-work">Our work</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#about">About</a>
+      <a class="btn btn--light top__cta" href="#demo" data-to-form>Request a demo</a>
     </nav>
-    <a class="btn btn--teal" href="#demo" data-to-form>Request a demo</a>
+    <button class="top__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
   </div>
 </header>
 
 <main>
 
-<section class="hero">
-  <canvas data-waves aria-hidden="true"></canvas>
+<section class="hero hero--page" aria-labelledby="hero-title">
+  <svg class="hero__lines" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#3f9f97" stroke-width="1">
+      <path d="M-40 610 C 260 560, 520 700, 820 600 S 1260 440, 1500 520" opacity=".55"/>
+      <path d="M-40 630 C 260 580, 520 720, 820 622 S 1260 464, 1500 546" opacity=".45"/>
+      <path d="M-40 650 C 260 600, 520 740, 820 644 S 1260 488, 1500 572" opacity=".38"/>
+      <path d="M-40 670 C 260 620, 520 760, 820 666 S 1260 512, 1500 598" opacity=".3"/>
+      <path d="M-40 690 C 260 640, 520 780, 820 688 S 1260 536, 1500 624" opacity=".24"/>
+      <path d="M-40 710 C 260 660, 520 800, 820 710 S 1260 560, 1500 650" opacity=".18"/>
+      <path d="M-40 730 C 260 680, 520 820, 820 732 S 1260 584, 1500 676" opacity=".13"/>
+    </g>
+  </svg>
   <div class="wrap hero__inner">
-    <div class="hero__text">
-      <p class="eyebrow" style="color: var(--accent-200)">Case study · Produce trading</p>
-      <h1 style="margin-top: 16px">Meri Fruits: the back office for fresh produce consignment.</h1>
-      <p class="hero__sub">Every morning it pulls the market's sales and payment reports, keeps your book, matches every payment, tracks every carton and tells you where next week's stock should go.</p>
-      <div class="hero__actions">
-        <a class="btn btn--light" href="#modules">Explore the app</a>
-        <a class="btn btn--line" href="#demo" data-to-form>Request a demo</a>
-      </div>
-      <p class="hero__note">AI integrated software by Meri.Software. Live with a produce trader.</p>
+    <p class="mono hero__kicker">Case study · Produce trading</p>
+    <h1 id="hero-title">Meri Fruits: the back office for fresh produce consignment.</h1>
+    <p class="hero__sub">Every morning it pulls the market's sales and payment reports, keeps your book, matches every payment, tracks every carton and tells you where next week's stock should go.</p>
+    <div class="hero__actions">
+      <a class="btn btn--light" href="#modules">Explore the app</a>
+      <a class="btn btn--line" href="#demo" data-to-form>Request a demo</a>
     </div>
+  </div>
+  <ul class="wrap hero__facts mono">
+    <li>AI integrated software by Meri.Software</li>
+    <li>Live with a produce trader</li>
+  </ul>
+</section>
+
+<section class="shotband" aria-label="The Meri Fruits Insights screen">
+  <div class="wrap">
     <a class="shot" href="images/meri-fruits/insights.jpg" target="_blank" rel="noopener">
       <img src="images/meri-fruits/insights.jpg" width="2400" height="1718" alt="Meri Fruits Insights: statements worth asking about, sales value, cartons, statements, products, markets and agents, with best sellers, sales by market and sales per day.">
       <span class="shot__cap">Meri Fruits · Insights <span>Sample data</span></span>
@@ -56,30 +82,33 @@
   </div>
 </section>
 
-<section class="sect sect--white" id="how">
+<section class="sect" id="how">
   <div class="wrap">
-    <p class="eyebrow">How consignment works</p>
-    <h2>You're not there when it sells.</h2>
-    <p class="sect__lead">Produce is placed with a market agent, sold off the floor over days, and paid out less the agent's deductions. The only account of what happened is the agent's reports, and most businesses still type them into Excel by hand. Meri Fruits takes that job over, checks the work, and plans what happens next.</p>
-    <div class="steps steps--four">
-      <div class="step"><h3>Stock leaves on your delivery note</h3><p>Every load is recorded the way you write it, so you know what went where before the market reports a single sale.</p></div>
-      <div class="step"><h3>Agents sell and report</h3><p>Daily sales, payment runs and summaries land on the market's portal, each in its own format and often days apart.</p></div>
-      <div class="step"><h3>Pulled every morning</h3><p>At 08:00 Meri Fruits signs in to the market portal, collects yesterday's reports and puts them on the book.</p></div>
-      <div class="step"><h3>You see it all, and plan</h3><p>What's paid, what's owed, what's on the floor, and where next week's stock should go, all in one app.</p></div>
+    <div class="sect-head">
+      <p class="mono label">How consignment works</p>
+      <h2>You're not there when it sells.</h2>
+      <p>Produce is placed with a market agent, sold off the floor over days, and paid out less the agent's deductions. The only account of what happened is the agent's reports, and most businesses still type them into Excel by hand. Meri Fruits takes that job over, checks the work, and plans what happens next.</p>
+    </div>
+    <div class="quad">
+      <article><p class="mono">01</p><h3>Stock leaves on your delivery note</h3><p>Every load is recorded the way you write it, so you know what went where before the market reports a single sale.</p></article>
+      <article><p class="mono">02</p><h3>Agents sell and report</h3><p>Daily sales, payment runs and summaries land on the market's portal, each in its own format and often days apart.</p></article>
+      <article><p class="mono">03</p><h3>Pulled every morning</h3><p>At 08:00 Meri Fruits signs in to the market portal, collects yesterday's reports and puts them on the book.</p></article>
+      <article><p class="mono">04</p><h3>You see it all, and plan</h3><p>What's paid, what's owed, what's on the floor, and where next week's stock should go, all in one app.</p></article>
     </div>
   </div>
 </section>
 
-<section class="sect" id="modules">
+<section class="sect sect--soft" id="modules">
   <div class="wrap">
-    <p class="eyebrow">Nine modules, one app</p>
-    <h2>Explore Meri Fruits.</h2>
-    <p class="sect__lead">Every screen below is the real app, captured with sample data. Click a screen to see it full size.</p>
+    <div class="sect-head">
+      <p class="mono label">Nine modules, one app</p>
+      <h2>Explore Meri Fruits.</h2>
+      <p>Every screen below is the real app, captured with sample data. Click a screen to see it full size.</p>
+    </div>
     <div class="mods">
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">01 · Daily pull</span>
+          <span class="mono mod__num">01 · Daily pull</span>
           <h3>Yesterday's reports, on the book by 8am.</h3>
           <p>Every morning Meri Fruits signs in to the market's portal, collects yesterday's sales and payments, and saves them for you.</p>
           <ul>
@@ -91,10 +120,9 @@
         </div>
         <a class="shot" href="images/meri-fruits/settings.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/settings.jpg" width="2400" height="1166" loading="lazy" alt="Meri Fruits Settings: the market portal account, a pull every day at 08:00, and the sales and payments pulled each day."><span class="shot__cap">Settings · Market portal <span>Sample data</span></span></a>
       </article>
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">02 · Sales capture</span>
+          <span class="mono mod__num">02 · Sales capture</span>
           <h3>Every docket read. Your book kept.</h3>
           <p>Pulled or dropped in by hand, as PDF or CSV, Meri Fruits reads every docket and shows you anything it's unsure of before it saves.</p>
           <ul>
@@ -104,12 +132,11 @@
             <li>Flags anything it can't prove, like a missing product code, and remembers your answer</li>
           </ul>
         </div>
-        <a class="shot" href="images/meri-fruits/sales-review.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/sales-review.jpg" width="1268" height="2308" loading="lazy" alt="Meri Fruits sales review: rows read, delivery note groups, cartons and sales value, with rows grouped by delivery note ready to save."><span class="shot__cap">Sales and payments · Review <span>Sample data</span></span></a>
+        <a class="shot shot--tall" href="images/meri-fruits/sales-review.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/sales-review.jpg" width="1268" height="2308" loading="lazy" alt="Meri Fruits sales review: rows read, delivery note groups, cartons and sales value, with rows grouped by delivery note ready to save."><span class="shot__cap">Sales and payments · Review <span>Sample data</span></span></a>
       </article>
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">03 · Payments and reconciliation</span>
+          <span class="mono mod__num">03 · Payments and reconciliation</span>
           <h3>Every payment matched to the sales it pays for.</h3>
           <p>Each payment is matched to its sales by account sale number, to the cent. Then the book is checked against the market's own records.</p>
           <ul>
@@ -121,10 +148,9 @@
         </div>
         <a class="shot" href="images/meri-fruits/reconcile.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/reconcile.jpg" width="1238" height="1430" loading="lazy" alt="Meri Fruits reconciliation: 9 payments matched, the nett matched, and one account sale flagged for a 26% deduction against a 15% usual rate."><span class="shot__cap">Sales and payments · Reconcile <span>Sample data</span></span></a>
       </article>
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">04 · Tracking</span>
+          <span class="mono mod__num">04 · Tracking</span>
           <h3>What's been paid, what's still to come, and why.</h3>
           <p>A running position across the whole book, narrowed to any month or week whenever you want.</p>
           <ul>
@@ -134,12 +160,11 @@
             <li>Payments it can't place with certainty are listed to check, and moved in one click</li>
           </ul>
         </div>
-        <a class="shot" href="images/meri-fruits/tracking.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/tracking.jpg" width="2400" height="2133" loading="lazy" alt="Meri Fruits Tracking: paid and still to come, outstanding by market and agent, stock on hand, and payments per delivery note."><span class="shot__cap">Tracking <span>Sample data</span></span></a>
+        <a class="shot shot--tall" href="images/meri-fruits/tracking.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/tracking.jpg" width="2400" height="2133" loading="lazy" alt="Meri Fruits Tracking: paid and still to come, outstanding by market and agent, stock on hand, and payments per delivery note."><span class="shot__cap">Tracking <span>Sample data</span></span></a>
       </article>
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">05 · Stock</span>
+          <span class="mono mod__num">05 · Stock</span>
           <h3>Every carton, from your own delivery notes.</h3>
           <p>The market's reports only show a line once something has sold, so unsold stock is invisible to them. Meri Fruits starts from your delivery notes instead.</p>
           <ul>
@@ -149,12 +174,11 @@
             <li>Cartons on the floor per market, a printable stocktake sheet, and unsold stock carried forward</li>
           </ul>
         </div>
-        <a class="shot" href="images/meri-fruits/stock.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/stock.jpg" width="2400" height="1916" loading="lazy" alt="Meri Fruits Stock: cartons on the floor, sold but not paid, sold and paid, per market stocktake sheets, and delivery notes with their status."><span class="shot__cap">Stock <span>Sample data</span></span></a>
+        <a class="shot shot--tall" href="images/meri-fruits/stock.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/stock.jpg" width="2400" height="1916" loading="lazy" alt="Meri Fruits Stock: cartons on the floor, sold but not paid, sold and paid, per market stocktake sheets, and delivery notes with their status."><span class="shot__cap">Stock <span>Sample data</span></span></a>
       </article>
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">06 · Insights</span>
+          <span class="mono mod__num">06 · Insights</span>
           <h3>What sells, where, and how the agents treat your money.</h3>
           <p>An overview of best sellers, markets and sales per day. Open any card for the detail.</p>
           <ul>
@@ -166,10 +190,9 @@
         </div>
         <a class="shot" href="images/meri-fruits/sales-days.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/sales-days.jpg" width="2400" height="1590" loading="lazy" alt="Meri Fruits sales per day: one bar per month split by product, with each month's sold, paid and owed totals."><span class="shot__cap">Insights · Sales per day <span>Sample data</span></span></a>
       </article>
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">07 · Procurement</span>
+          <span class="mono mod__num">07 · Procurement</span>
           <h3>What to take on, how much, and which market gets it.</h3>
           <p>A buy plan worked out from what has actually cleared, how fast and at what price, split across the markets that sell each product best.</p>
           <ul>
@@ -179,12 +202,11 @@
             <li>An order sheet and a dispatch sheet as PDFs, ready for whoever loads the trucks</li>
           </ul>
         </div>
-        <a class="shot" href="images/meri-fruits/procurement.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/procurement.jpg" width="2400" height="2416" loading="lazy" alt="Meri Fruits Procurement: cartons to take on, what the market should return, where it goes across three markets, and the plan by product."><span class="shot__cap">Procurement · Buy plan <span>Sample data</span></span></a>
+        <a class="shot shot--tall" href="images/meri-fruits/procurement.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/procurement.jpg" width="2400" height="2416" loading="lazy" alt="Meri Fruits Procurement: cartons to take on, what the market should return, where it goes across three markets, and the plan by product."><span class="shot__cap">Procurement · Buy plan <span>Sample data</span></span></a>
       </article>
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">08 · Weekly stock and dispatch</span>
+          <span class="mono mod__num">08 · Weekly stock and dispatch</span>
           <h3>Paste the supplier's list. Get the loading plan.</h3>
           <p>Your supplier has a fixed amount each week. Paste their list exactly as it came, and Meri Fruits splits that stock across your markets.</p>
           <ul>
@@ -194,12 +216,11 @@
             <li>The loading instructions download as a dispatch sheet</li>
           </ul>
         </div>
-        <a class="shot" href="images/meri-fruits/supply.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/supply.jpg" width="2400" height="1960" loading="lazy" alt="Meri Fruits supplier stock planner: a pasted supplier list matched to products, split across three markets with what goes on each truck."><span class="shot__cap">Procurement · Supplier's stock <span>Sample data</span></span></a>
+        <a class="shot shot--tall" href="images/meri-fruits/supply.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/supply.jpg" width="2400" height="1960" loading="lazy" alt="Meri Fruits supplier stock planner: a pasted supplier list matched to products, split across three markets with what goes on each truck."><span class="shot__cap">Procurement · Supplier's stock <span>Sample data</span></span></a>
       </article>
-
       <article class="mod">
         <div class="mod__text">
-          <span class="mod__num">09 · Assistant</span>
+          <span class="mono mod__num">09 · Assistant</span>
           <h3>Ask your book a question in plain English.</h3>
           <p>"Which market pays the most for grapes?" "What should I buy more of next month?" The assistant sees every screen, and conversations are kept.</p>
           <ul>
@@ -211,41 +232,40 @@
         </div>
         <a class="shot" href="images/meri-fruits/assistant.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/assistant.jpg" width="2400" height="1500" loading="lazy" alt="Meri Fruits assistant panel open beside Insights, offering questions such as what sold best last month and which market pays the most for grapes."><span class="shot__cap">Ask <span>Sample data</span></span></a>
       </article>
-
     </div>
   </div>
 </section>
 
-<section class="sect sect--white" id="phone">
-  <div class="wrap">
-    <div class="mod" style="padding: 0">
-      <div class="mod__text">
-        <p class="eyebrow">Office, market floor or bakkie</p>
-        <h2>On any screen.</h2>
-        <p class="sect__lead">Meri Fruits is built for phones and tablets as well as the office. The tabs scroll, lists keep their amounts in view, and the buy plan turns into one card per line, so you can check what's owed from the market floor.</p>
-        <ul>
-          <li>Web dashboard on any browser</li>
-          <li>Windows desktop app</li>
-          <li>Phones and tablets, same login</li>
-        </ul>
-      </div>
-      <a class="shot phone-shot" href="images/meri-fruits/phone-tracking.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/phone-tracking.jpg" width="1170" height="2532" loading="lazy" alt="Meri Fruits Tracking on a phone: paid and still to come, and outstanding money by market."></a>
+<section class="sect" id="phone">
+  <div class="wrap phone">
+    <div>
+      <p class="mono label">Office, market floor or bakkie</p>
+      <div class="sect-head"><h2>On any screen.</h2>
+      <p>Meri Fruits is built for phones and tablets as well as the office. The tabs scroll, lists keep their amounts in view, and the buy plan turns into one card per line, so you can check what's owed from the market floor.</p></div>
+      <ul>
+        <li>Web dashboard on any browser</li>
+        <li>Windows desktop app</li>
+        <li>Phones and tablets, same login</li>
+      </ul>
     </div>
+    <a class="phone__shot" href="images/meri-fruits/phone-tracking.jpg" target="_blank" rel="noopener"><img src="images/meri-fruits/phone-tracking.jpg" width="1170" height="2532" loading="lazy" alt="Meri Fruits Tracking on a phone: paid and still to come, and outstanding money by market."></a>
   </div>
 </section>
 
-<section class="sect" id="rules">
+<section class="sect sect--soft" id="rules">
   <div class="wrap">
-    <p class="eyebrow">Built to handle real money</p>
-    <h2>Rules it won't break.</h2>
-    <p class="sect__lead">You settle real money with real suppliers off these numbers. A figure that's quietly wrong is worse than a gap you can see, so Meri Fruits is built around a few firm rules.</p>
-    <div class="cats">
-      <article class="cat"><span class="card__num">01</span><h3>No figure is invented</h3><p>Where a report doesn't carry a number, Meri Fruits asks for it once or shows the gap. It never fills it with a default.</p></article>
-      <article class="cat"><span class="card__num">02</span><h3>Checked against the market</h3><p>Outstanding money is held up against the market's own Summary of Deliveries, line by line.</p></article>
-      <article class="cat"><span class="card__num">03</span><h3>Doubt goes to a person</h3><p>A payment it can't place with certainty is listed for you to decide. Every decision is kept and can be undone.</p></article>
-      <article class="cat"><span class="card__num">04</span><h3>Every flag shows its numbers</h3><p>Nothing is called fraud. A high deduction is a question with the figures attached, not an accusation.</p></article>
-      <article class="cat"><span class="card__num">05</span><h3>The AI never does the maths</h3><p>Totals are calculated by code. The assistant only explains them and can't change a single record.</p></article>
-      <article class="cat"><span class="card__num">06</span><h3>Access is controlled</h3><p>Invite only sign in, encrypted portal passwords, and staff and admins see only what they're allowed to.</p></article>
+    <div class="sect-head">
+      <p class="mono label">Built to handle real money</p>
+      <h2>Rules it won't break.</h2>
+      <p>You settle real money with real suppliers off these numbers. A figure that's quietly wrong is worse than a gap you can see, so Meri Fruits is built around a few firm rules.</p>
+    </div>
+    <div class="grid3">
+      <article><p class="mono">/01</p><h3>No figure is invented</h3><p>Where a report doesn't carry a number, Meri Fruits asks for it once or shows the gap. It never fills it with a default.</p></article>
+      <article><p class="mono">/02</p><h3>Checked against the market</h3><p>Outstanding money is held up against the market's own Summary of Deliveries, line by line.</p></article>
+      <article><p class="mono">/03</p><h3>Doubt goes to a person</h3><p>A payment it can't place with certainty is listed for you to decide. Every decision is kept and can be undone.</p></article>
+      <article><p class="mono">/04</p><h3>Every flag shows its numbers</h3><p>Nothing is called fraud. A high deduction is a question with the figures attached, not an accusation.</p></article>
+      <article><p class="mono">/05</p><h3>The AI never does the maths</h3><p>Totals are calculated by code. The assistant only explains them and can't change a single record.</p></article>
+      <article><p class="mono">/06</p><h3>Access is controlled</h3><p>Invite only sign in, encrypted portal passwords, and staff and admins see only what they're allowed to.</p></article>
     </div>
   </div>
 </section>
@@ -253,7 +273,7 @@
 <section class="ask" id="demo">
   <div class="wrap ask__grid">
     <div>
-      <p class="eyebrow">See it with your own reports</p>
+      <p class="mono label">See it with your own reports</p>
       <h2>Run your book on Meri Fruits.</h2>
       <p class="ask__lead">We'll walk you through it using reports in the format your agents already send.</p>
       <ul class="ask__list">
@@ -269,7 +289,7 @@
         <input class="contact contact-field" id="contact-end" type="text" autocomplete="email" placeholder="Email or WhatsApp number" aria-describedby="fine-end">
         <div class="phone-opt"><label for="phone-end">Phone number, for a quick call back <span>(optional)</span></label><input class="contact phone-field" id="phone-end" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 082 123 4567"></div>
         <fieldset><legend>What would you like to see?</legend><div class="chips"></div><input class="other" type="text" placeholder="In a few words" aria-label="What would you like to see?" hidden></fieldset>
-        <button class="btn btn--dark" type="submit">Request my demo</button>
+        <button class="btn btn--teal" type="submit">Request my demo</button>
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="error" role="alert" hidden></p>
         <p class="fine" id="fine-end">By sending, you agree we may contact you about a demo. <a href="privacy.html" target="_blank">Privacy Notice</a>.</p>
@@ -280,16 +300,65 @@
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <span>© <span id="year">2026</span> Meri Software (Pty) Ltd · Reg. 2026/640209/07</span>
-    <span><a href="index.html">Home</a> · <a href="vertical-ai.html">Vertical AI</a> · <a href="custom-software.html">AI Software</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a> · visser@meri-ai.com</span>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <a class="logo logo--dark" href="index.html"><img src="images/logo-mark.svg" alt="" width="39" height="22">Meri.Software</a>
+      <p>Vertical AI trained on your business, linked per department. Built in Cape Town.</p>
+      <div class="foot__pills">
+        <a class="pill" href="https://wa.me/27817013089" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="pill" href="mailto:visser@meri-ai.com">Email</a>
+        <a class="pill" href="tel:+27817013089">Call</a>
+      </div>
+    </div>
+    <div>
+      <p class="mono foot__h">Departments</p>
+      <ul>
+        <li><a href="vertical-ai.html#layer">Operations</a></li>
+        <li><a href="vertical-ai.html#layer">Logistics</a></li>
+        <li><a href="vertical-ai.html#layer">Finance</a></li>
+        <li><a href="vertical-ai.html#layer">Sales</a></li>
+        <li><a href="vertical-ai.html#layer">Procurement</a></li>
+        <li><a href="vertical-ai.html#layer">Compliance</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Industries</p>
+      <ul>
+        <li><a href="index.html#industries">Fresh produce</a></li>
+        <li><a href="index.html#industries">Haulage and mining logistics</a></li>
+        <li><a href="index.html#industries">Industrial supply</a></li>
+        <li><a href="index.html#industries">Engineering and site services</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Company</p>
+      <ul>
+        <li><a href="vertical-ai.html">Vertical AI</a></li>
+        <li><a href="custom-software.html">Custom builds</a></li>
+        <li><a href="meri-fruits.html">Meri Fruits case study</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Free AI map</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Legal</p>
+      <ul>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="privacy.html">Privacy Notice</a></li>
+        <li><a href="mailto:visser@meri-ai.com">visser@meri-ai.com</a></li>
+        <li><a href="tel:+27817013089">081 701 3089</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot__bottom mono">
+    <span>© <span id="year">2026</span> Meri Software (Pty) Ltd · Cape Town · Reg. 2026/640209/07</span>
   </div>
 </footer>
 
 <script src="js/lead-form.js"></script>
 <script src="js/frame.js"></script>
-<script src="js/waves.js"></script>
 <script src="js/whatsapp.js" data-text="Hi Meri.Software, I saw the Meri Fruits case study and I'd like to know more."></script>
 </body>
 </html>

@@ -8,46 +8,48 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
   </script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terms of Use · Meri.Software</title>
-  <meta name="description" content="The terms that apply to your use of the Meri.Software website.">
-  <meta name="robots" content="noindex">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Geist:wght@300;400;500&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-  <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="stylesheet" href="css/brand.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use · Meri.Software</title>
+<meta name="description" content="The terms that apply to your use of the Meri.Software website.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="images/logo-mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Fonts load without holding up the first paint; the system fallbacks in site.css show until they arrive -->
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
 
-  <header class="container">
-    <nav class="nav">
-      <div class="nav__inner" style="width:100%">
-        <a href="index.html" class="logo" aria-label="Meri.Software home">
-          <img class="logo__mark" src="images/logo-mark.svg" alt="" width="42" height="24">
-          <span><b>Meri</b><i>.Software</i></span>
-          <span class="logo__tag">The Operations<br>Automation Company</span>
-        </a>
-        <a href="index.html" class="btn btn--ghost">← Back to site</a>
-      </div>
+<header class="top" id="top">
+  <div class="top__bar">
+    <a class="logo" href="index.html"><img src="images/logo-mark.svg" alt="" width="39" height="22">Meri.Software</a>
+    <nav aria-label="Main" id="site-nav">
+      <a href="vertical-ai.html">Vertical AI</a>
+      <a href="custom-software.html">Custom builds</a>
+      <a href="index.html#our-work">Our work</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#about">About</a>
+      <a class="btn btn--light top__cta" href="index.html#contact" data-to-form>Get a free AI map</a>
     </nav>
-  </header>
+    <button class="top__toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
 
-  <main class="container legal">
+<main class="legal">
+  <div class="wrap">
     <div class="legal__head">
-      <span class="tag">Legal</span>
-      <h1 class="display display--lg">Terms<br>of use.</h1>
-      <p class="mono muted">Last updated: 24 September 2026</p>
+      <p class="mono label">Legal</p>
+      <h1>Terms of use.</h1>
+      <p class="mono">Last updated: 24 September 2026</p>
     </div>
 
     <div class="legal__grid">
       <aside class="legal__toc" aria-label="Contents">
-        <p class="mono muted">Contents</p>
+        <p class="mono">Contents</p>
         <ol>
           <li><a href="#t1">Who we are</a></li>
           <li><a href="#t2">Accepting these terms</a></li>
@@ -67,7 +69,7 @@
         </ol>
       </aside>
 
-      <article class="legal__body card">
+      <article class="legal__body">
         <div class="legal__notice">
           <strong>Important: please read.</strong>
           These terms contain clauses that <b>limit our liability</b> (section 9), place <b>risk on you</b>
@@ -194,15 +196,66 @@
         </section>
       </article>
     </div>
-  </main>
+  </div>
+</main>
 
-  <footer class="footer footer--slim">
-    <div class="container footer__bottom">
-      <span class="mono">© <span id="year">2026</span> Meri Software (Pty) Ltd · The Operations Automation Company · Reg. 2026/640209/07</span>
-      <span class="mono"><a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></span>
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <a class="logo logo--dark" href="index.html"><img src="images/logo-mark.svg" alt="" width="39" height="22">Meri.Software</a>
+      <p>Vertical AI trained on your business, linked per department. Built in Cape Town.</p>
+      <div class="foot__pills">
+        <a class="pill" href="https://wa.me/27817013089" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="pill" href="mailto:visser@meri-ai.com">Email</a>
+        <a class="pill" href="tel:+27817013089">Call</a>
+      </div>
     </div>
-  </footer>
+    <div>
+      <p class="mono foot__h">Departments</p>
+      <ul>
+        <li><a href="vertical-ai.html#layer">Operations</a></li>
+        <li><a href="vertical-ai.html#layer">Logistics</a></li>
+        <li><a href="vertical-ai.html#layer">Finance</a></li>
+        <li><a href="vertical-ai.html#layer">Sales</a></li>
+        <li><a href="vertical-ai.html#layer">Procurement</a></li>
+        <li><a href="vertical-ai.html#layer">Compliance</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Industries</p>
+      <ul>
+        <li><a href="index.html#industries">Fresh produce</a></li>
+        <li><a href="index.html#industries">Haulage and mining logistics</a></li>
+        <li><a href="index.html#industries">Industrial supply</a></li>
+        <li><a href="index.html#industries">Engineering and site services</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Company</p>
+      <ul>
+        <li><a href="vertical-ai.html">Vertical AI</a></li>
+        <li><a href="custom-software.html">Custom builds</a></li>
+        <li><a href="meri-fruits.html">Meri Fruits case study</a></li>
+        <li><a href="index.html#pricing">Pricing</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Free AI map</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="mono foot__h">Legal</p>
+      <ul>
+        <li><a href="terms.html">Terms of Use</a></li>
+        <li><a href="privacy.html">Privacy Notice</a></li>
+        <li><a href="mailto:visser@meri-ai.com">visser@meri-ai.com</a></li>
+        <li><a href="tel:+27817013089">081 701 3089</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap foot__bottom mono">
+    <span>© <span id="year">2026</span> Meri Software (Pty) Ltd · Cape Town · Reg. 2026/640209/07</span>
+  </div>
+</footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script src="js/frame.js"></script>
 </body>
 </html>
